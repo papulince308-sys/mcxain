@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CRONOS Tienda</title>
+<link rel="icon" type="image/png" href="imagenes/favicon.png">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Jost:wght@300;400;500;600&family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+
+<nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+  <div class="container">
+    <a class="navbar-brand" href="index.html"><i class="bi bi-clock-history"></i> CRONOS</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Alternar navegación">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+        <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+        <li class="nav-item"><a class="nav-link active" aria-current="page" href="tienda.html">Tienda</a></li>
+        <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Más</a>
+          <ul class="dropdown-menu dropdown-menu-end">
+            <li><a class="dropdown-item" href="blog.html"><i class="bi bi-journal-text me-2"></i>Blog</a></li>
+            <li><a class="dropdown-item" href="noticias.html"><i class="bi bi-megaphone me-2"></i>Noticias</a></li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<section class="py-5 bg-cream">
+  <div class="container">
+    <p class="eyebrow text-center">Catálogo</p>
+    <h1 class="text-center mb-2">Nuestros Relojes</h1>
+    <div class="dial-divider mx-auto mb-4" style="max-width:280px;"><span>Tienda</span></div>
+
+
+    <ul class="nav nav-tabs justify-content-center mb-4" id="tiendaTabs" role="tablist">
+      <li class="nav-item" role="presentation">
+        <button class="nav-link active" id="deportivo-tab" data-bs-toggle="tab" data-bs-target="#deportivo" type="button" role="tab">
+          <i class="bi bi-stopwatch me-1"></i> Deportivos
+        </button>
+      </li>
+      <li class="nav-item" role="presentation">
+        <button class="nav-link" id="clasico-tab" data-bs-toggle="tab" data-bs-target="#clasico" type="button" role="tab">
+          <i class="bi bi-award me-1"></i> Clásicos
+        </button>
+      </li>
+      <li class="nav-item" role="presentation">
+        <button class="nav-link" id="lujo-tab" data-bs-toggle="tab" data-bs-target="#lujo" type="button" role="tab">
+          <i class="bi bi-gem me-1"></i> Lujo <span class="badge bg-warning text-dark ms-1">Nuevo</span>
+        </button>
+      </li>
+    </ul>
+
+    <div class="tab-content" id="tiendaTabsContent">
+
+
+      <div class="tab-pane fade show active" id="deportivo" role="tabpanel">
+        <h5 class="mb-3">Categoría Deportivo</h5>
+
+        <div class="row g-4">
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card product-card h-100 rounded-soft overflow-hidden">
+              <span class="badge bg-danger position-absolute m-2">Oferta -15%</span>
+              <img src="imagenes/coleccion deportivo 2 .png" class="card-img-top" alt="Reloj deportivo cronógrafo">
+              <div class="card-body">
+                <h6 class="card-title">Dragon Metal</h6>
+                <p class="card-text small text-muted">Caja de acero, correa de silicona, resistencia contra golpes.</p>
+                <p class="price-tag mb-2">S/ XXX.00</p>
+                <div class="d-flex gap-2">
+                  <button class="btn btn-gold btn-sm" data-bs-toggle="tooltip" title="Disponible en negro, azul y verde">Ver colores</button>
+                  <button class="btn btn-outline-secondary btn-sm">Envío</button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card product-card h-100 rounded-soft overflow-hidden">
+              <img src="imagenes/coleccion deportivo.png" class="card-img-top" alt="Reloj deportivo GPS">
+              <div class="card-body">
+                <h6 class="card-title">Cromo old</h6>
+                <p class="card-text small text-muted">Modelo estilo calsico con diseño minimalista</p></br>
+                <p class="price-tag mb-2">S/ XXX.00</p>
+                <div class="d-flex gap-2">
+                  <button class="btn btn-gold btn-sm" data-bs-toggle="tooltip" title="Batería con XX días de autonomía">Ver specs</button>
+                  <button class="btn btn-outline-secondary btn-sm">Envío</button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card product-card h-100 rounded-soft overflow-hidden">
+              <span class="badge bg-success position-absolute m-2">Nuevo</span>
+              <img src="imagenes/coelcion deportiva 3.png" class="card-img-top" alt="Reloj deportivo sumergible">
+              <div class="card-body">
+                <h6 class="card-title">Lady Diver</h6>
+                <p class="card-text small text-muted">Sumergible hasta 200m, manezillas de titanio.</p>
+                <p class="price-tag mb-2">S/ XXX.00</p>
+                <div class="d-flex gap-2">
+                  <button class="btn btn-gold btn-sm" data-bs-toggle="tooltip" title="Certificado ISO 6425 para buceo">Certificación</button>
+                  <button class="btn btn-outline-secondary btn-sm">Envío</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="tab-pane fade" id="clasico" role="tabpanel">
+        <h5 class="mb-3">Categoría Clásico</h5>
+
+        <div class="row g-4">
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card product-card h-100 rounded-soft overflow-hidden">
+              <img src="imagenes/colecion clasica.png" class="card-img-top" alt="Reloj clásico cuero">
+              <div class="card-body">
+                <h6 class="card-title">Heritage Leather</h6>
+                <p class="card-text small text-muted">Caja de 40mm, correa de cuero curtido a mano.</p>
+                <p class="price-tag mb-2">S/ X,XXX.00</p>
+                <button class="btn btn-gold btn-sm" data-bs-toggle="tooltip" title="Disponible en café, negro y cognac">Ver correas</button>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card product-card h-100 rounded-soft overflow-hidden">
+              <img src="imagenes/colecion clasica2.png" class="card-img-top" alt="Reloj clásico automático">
+              <div class="card-body">
+                <h6 class="card-title">Automático Vintage</h6>
+                <p class="card-text small text-muted">Movimiento automático visible, fondo de cristal.</p>
+                <p class="price-tag mb-2">S/ XXX.00</p>
+                <button class="btn btn-gold btn-sm" data-bs-toggle="tooltip" title="Engranajes fluidos">Ver movimiento</button>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card product-card h-100 rounded-soft overflow-hidden">
+              <img src="imagenes/colecion clasica3.png" class="card-img-top" alt="Reloj clásico esfera nácar">
+              <div class="card-body">
+                <h6 class="card-title">Nácar Elegance</h6>
+                <p class="card-text small text-muted">Esfera de nácar natural, índices bañados en oro.</p>
+                <p class="price-tag mb-2">S/ X,XXX.00</p>
+                <button class="btn btn-gold btn-sm" data-bs-toggle="tooltip" title="Edición gold">Ver detalle</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="tab-pane fade" id="lujo" role="tabpanel">
+        <h5 class="mb-3">Categoría Lujo <span class="badge bg-warning text-dark">Novedad</span></h5>
+
+        <div class="row g-4">
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card product-card h-100 rounded-soft overflow-hidden">
+              <img src="imagenes/coleccionde lujo.png" class="card-img-top" alt="Reloj de lujo oro 18k">
+              <div class="card-body">
+                <h6 class="card-title">Jade coleccion</h6>
+                <p class="card-text small text-muted">Caja de oro macizo, edición limitada.</p>
+                <p class="price-tag mb-2">S/ XX,XXX.00</p>
+                <button class="btn btn-gold btn-sm" data-bs-toggle="tooltip" title="Incluye certificado de autenticidad numerado">Certificado</button>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card product-card h-100 rounded-soft overflow-hidden">
+              <img src="imagenes/coleccion de lujo2.png" class="card-img-top" alt="Reloj de lujo zafiro">
+              <div class="card-body">
+                <h6 class="card-title">Sapphire Reserve</h6>
+                <p class="card-text small text-muted">Cristal de zafiro tallado, bisel con circonias.</p>
+                <p class="price-tag mb-2">S/ XX,XXX.00</p>
+                <button class="btn btn-gold btn-sm" data-bs-toggle="tooltip" title="Resistente a rayones grado joyería">Detalle técnico</button>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card product-card h-100 rounded-soft overflow-hidden">
+              <img src="imagenes/coleccion de lujo 3.png" class="card-img-top" alt="Reloj de lujo edición limitada">
+              <div class="card-body">
+                <h6 class="card-title">Pris marine</h6>
+                <p class="card-text small text-muted">Edición firmada, caja de titanio .</p>
+                <p class="price-tag mb-2">S/ XX,XXX.00</p>
+                <button class="btn btn-gold btn-sm" data-bs-toggle="tooltip" title="Solo 50 unidades disponibles en Perú">Disponibilidad</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer py-4">
+  <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-3 text-center"></br>
+    <p class="mb-0 small">CRONOS 2026</p>
+    <div class="d-flex gap-3 fs-5">
+      <a href="#"><i class="bi bi-instagram"></i></a>
+      <a href="#"><i class="bi bi-youtube"></i></a>
+      <a href="#"><i class="bi bi-tiktok"></i></a>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+
+  var tooltipTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="tooltip"]'));
+  tooltipTriggerList.map(function (el) { return new bootstrap.Tooltip(el); });
+</script>
+</body>
+</html>

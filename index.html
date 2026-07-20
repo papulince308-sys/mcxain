@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CRONOS Inicio</title>
+<link rel="icon" type="image/png" href="imagenes/favicon.png">
+
+<meta name="description" content="CRONOS, relojería especializada en colecciones deportivas, clásicas y de alta joyería.">
+
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Jost:wght@300;400;500;600&family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+
+<nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+  <div class="container">
+    <a class="navbar-brand" href="index.html"><i class="bi bi-clock-history"></i> CRONOS</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Alternar navegación">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Inicio</a></li>
+        <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+        <li class="nav-item"><a class="nav-link" href="tienda.html">Tienda</a></li>
+        <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Más</a>
+          <ul class="dropdown-menu dropdown-menu-end">
+            <li><a class="dropdown-item" href="blog.html"><i class="bi bi-journal-text me-2"></i>Blog</a></li>
+            <li><a class="dropdown-item" href="noticias.html"><i class="bi bi-megaphone me-2"></i>Noticias</a></li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+<div id="heroCarousel" class="carousel slide hero-carousel" data-bs-ride="carousel">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <div class="position-relative">
+        <img src="imagenes/imagen carrusel 1.png" class="d-block w-100 hero-carousel" style="height:78vh;min-height:420px;object-fit:cover;" alt="Colección deportiva CRONOS">
+        <div class="hero-overlay"></div>
+      </div>
+      <div class="carousel-caption text-start">
+        <p class="eyebrow mb-2">Colección deportiva</p>
+        <h1 class="display-4 fw-bold">Precisión para cada movimiento</h1>
+        <p class="d-none d-md-block fs-5">Resistencia al agua, cronógrafo integrado y correa de silicona premium.</p>
+        <a href="tienda.html" class="btn btn-gold mt-2">Ver colección</a>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <div class="position-relative">
+        <img src="imagenes/imagen carrusel 3.png" class="d-block w-100" style="height:78vh;min-height:420px;object-fit:cover;" alt="Colección clásica CRONOS">
+        <div class="hero-overlay"></div>
+      </div>
+      <div class="carousel-caption text-start">
+        <p class="eyebrow mb-2">Colección clásica</p>
+        <h1 class="display-4 fw-bold">Elegancia atemporal</h1>
+        <p class="d-none d-md-block fs-5">Maquinaria automática y correa de cuero curtido a mano.</p>
+        <a href="tienda.html" class="btn btn-gold mt-2">Ver colección</a>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <div class="position-relative">
+        <img src="imagenes/imagen carrusel 2.png" class="d-block w-100" style="height:78vh;min-height:420px;object-fit:cover;" alt="Alta joyería CRONOS">
+        <div class="hero-overlay"></div>
+      </div>
+      <div class="carousel-caption text-start">
+        <p class="eyebrow mb-2">Alta relojería</p>
+        <h1 class="display-4 fw-bold">Piezas de colección</h1>
+        <p class="d-none d-md-block fs-5">Ediciones limitadas en oro de 18k y zafiro tallado.</p>
+        <a href="tienda.html" class="btn btn-gold mt-2">Ver colección</a>
+      </div>
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Anterior</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Siguiente</span>
+  </button>
+</div>
+
+
+<section class="py-5 bg-cream">
+  <div class="container py-4">
+    <p class="eyebrow text-center">Nuestros valores</p>
+    <h2 class="text-center mb-2">Tres movimientos, una sola marca</h2>
+    <div class="dial-divider mx-auto" style="max-width:280px;"><span>CRONOS</span></div>
+
+    <div class="row g-4 text-center">
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="feature-card p-4 h-100 bg-white rounded-soft shadow-sm">
+          <div class="feature-icon mx-auto"><i class="bi bi-stopwatch"></i></div>
+          <h5>Deportivo</h5>
+          <p class="text-muted small mb-0">Comodos, elegantes con materiales de primera.</p>
+        </div>
+      </div>
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="feature-card p-4 h-100 bg-white rounded-soft shadow-sm">
+          <div class="feature-icon mx-auto"><i class="bi bi-award"></i></div>
+          <h5>Clásico</h5>
+          <p class="text-muted small mb-0">Materiales nobles y correas de cuero genuino.</p>
+        </div>
+      </div>
+      <div class="col-12 col-md-12 col-lg-4">
+        <div class="feature-card p-4 h-100 bg-white rounded-soft shadow-sm">
+          <div class="feature-icon mx-auto"><i class="bi bi-gem"></i></div>
+          <h5>Alta joyería</h5>
+          <p class="text-muted small mb-0">Ediciones limitadas certificadas, numeradas y con garantía extendida.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="py-5 bg-cream text-center">
+  <div class="container py-3">
+    <h2 class="mb-3">Encuentra el reloj que marca tu ritmo</h2>
+    <a href="tienda.html" class="btn btn-outline-gold btn-lg px-4">Explorar tienda</a>
+  </div>
+</section>
+
+
+<section class="section-dark py-5">
+  <div class="container">
+    <div class="row g-4 text-center">
+      <div class="col-6 col-lg-3">
+        <i class="bi bi-truck fs-2 text-gold"></i>
+        <p class="text-mono small mt-2 mb-0">Envío asegurado</p>
+      </div>
+      <div class="col-6 col-lg-3">
+        <i class="bi bi-shield-check fs-2 text-gold"></i>
+        <p class="text-mono small mt-2 mb-0">Garantía 2 años</p>
+      </div>
+      <div class="col-6 col-lg-3">
+        <i class="bi bi-arrow-repeat fs-2 text-gold"></i>
+        <p class="text-mono small mt-2 mb-0">Cambios en 30 días</p>
+      </div>
+      <div class="col-6 col-lg-3">
+        <i class="bi bi-tools fs-2 text-gold"></i>
+        <p class="text-mono small mt-2 mb-0">Mantenimiento gratuito</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer py-4">
+  <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-3 text-center">
+    </br>
+    <p class="mb-0 small">CRONOS 2026</p>
+    <div class="d-flex gap-3 fs-5">
+      <a href="#"><i class="bi bi-instagram"></i></a>
+      <a href="#"><i class="bi bi-youtube"></i></a>
+      <a href="#"><i class="bi bi-tiktok"></i></a>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
